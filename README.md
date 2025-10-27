@@ -86,7 +86,7 @@ AIQS/
 ### 1️⃣ Clone the Repo
 
 ```bash
-git clone https://github.com/your-username/AIQS.git
+git clone https://github.com/uttam172/AIQS.git
 cd AIQS
 ```
 
